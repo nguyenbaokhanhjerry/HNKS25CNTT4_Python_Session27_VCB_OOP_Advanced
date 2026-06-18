@@ -163,7 +163,7 @@ def create_account(accounts):
                 interest_rate
             )
             accounts.append(account)
-            print("\nMở tài khoản Hybrid thành công!")
+            print("Mở tài khoản Hybrid thành công!")
             print(f"Chủ tài khoản: {account.owner_name}")
             return account
         case _:
@@ -242,7 +242,7 @@ def compare_accounts(accounts, current_account):
                 f"{account.owner_name} "
                 f"({account.balance:,.0f} VND)"
             )
-    index = int(input("\nChọn tài khoản để so sánh: ")) - 1
+    index = int(input("Chọn tài khoản để so sánh: ")) - 1
     if index < 0 or index >= len(accounts):
         print("Lựa chọn không hợp lệ!")
         return
